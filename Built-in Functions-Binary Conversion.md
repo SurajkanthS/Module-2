@@ -15,7 +15,8 @@ a=16
 print(bin(a))
 ```
 ## Output
-<img width="873" height="158" alt="image" src="https://github.com/user-attachments/assets/9af503f9-1a02-4359-af29-b71aa1e5997d" />
+<img width="171" height="76" alt="image" src="https://github.com/user-attachments/assets/af7e8ce7-c0e0-46ca-9d49-9f5bd1ffd422" />
+
 
 ## Result
 Successfully wrote a Python program to convert the number 16 into its binary representation using built-in Python functions.
